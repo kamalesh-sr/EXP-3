@@ -2,7 +2,7 @@
 
 | **Name:** |Kamalesh SR | **Reg. No.:** |26009583|
 |---|---|---|---|
-| **Date:** |28/11/2026 | **Batch / Section:** ||19EE305,26ODJ166
+| **Date:** |28/11/2026 | **Batch / Section:** |||19EE305,26ODJ166|
 
 ---
 
